@@ -11,7 +11,6 @@ A tree was created by clustering, translating, and identifying 100 DNA sequences
 | `r code.R` | PCoA, k-means, silhouette, representatives, phylogeny |
 | `orfpython.py` | ORF prediction and translation |
 | `sequences_by_outlet.zip` | Raw input data: 100 DNA sequences in 8 outlet folders|
-| `all_sequences.fasta` | 100 combined DNA sequences |
 | `all_sequences.aln-fasta` | DNA alignment (Clustal Omega) |
 | `representatives.fasta` | 1 DNA representative per group |
 | `orf_translated.fas` | Predicted proteins for the representatives |
