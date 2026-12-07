@@ -2,6 +2,7 @@ library(ggplot2)
 library(cluster)
 library(treesurgeon)
 
+#step 2
 seqs <- read.FASTA("all_sequences.aln-fasta")
 
 raw_distances <- dist.dna(
@@ -211,9 +212,11 @@ ggplot(pcoa_df, aes(x = PCoA1, y = PCoA2, colour = Outlet)) +
   ) +
   theme_classic()
 
+#step 3
 rep_seqs <- del.gaps(seqs[reps])
 write.FASTA(rep_seqs, "representatives.fasta")
 
+#step 7
 pdat <- read.phyDat("aligned_proteins.aln-fasta", format = "fasta", type = "AA")
 pdat
 
